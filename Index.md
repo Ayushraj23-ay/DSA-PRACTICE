@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Q1. Sum of Subarray Extremum Ratios I](./LeetCode/Easy/Q1%20Sum%20of%20Subarray%20Extremum%20Ratios%20I) - *Easy*
 - [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) - *Easy*
 - [Flipping an Image](./LeetCode/Easy/Flipping%20an%20Image) - *Easy*
 - [Minimum Number of Changes to Make Binary String Beautiful](./LeetCode/Medium/Minimum%20Number%20of%20Changes%20to%20Make%20Binary%20String%20Beautiful) - *Medium*
