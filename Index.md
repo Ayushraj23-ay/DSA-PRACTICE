@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) - *Easy*
 - [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) - *Easy*
 - [Product of Array Except Self](./LeetCode/Medium/Product%20of%20Array%20Except%20Self) - *Medium*
 - [Q2. Count Subarrays With Exactly Two Equal Endpoints](./LeetCode/Medium/Q2%20Count%20Subarrays%20With%20Exactly%20Two%20Equal%20Endpoints) - *Medium*
