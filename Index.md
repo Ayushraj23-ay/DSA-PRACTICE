@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Longest Mountain in Array](./LeetCode/Medium/Longest%20Mountain%20in%20Array) - *Medium*
 - [Contiguous Array](./LeetCode/Medium/Contiguous%20Array) - *Medium*
 - [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) - *Easy*
 - [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) - *Easy*
