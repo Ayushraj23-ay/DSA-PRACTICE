@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Contiguous Array](./LeetCode/Medium/Contiguous%20Array) - *Medium*
 - [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) - *Easy*
 - [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) - *Easy*
 - [Product of Array Except Self](./LeetCode/Medium/Product%20of%20Array%20Except%20Self) - *Medium*
