@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Q1. Sum of Integer Scores](./LeetCode/Easy/Q1%20Sum%20of%20Integer%20Scores) - *Easy*
 - [Longest Mountain in Array](./LeetCode/Medium/Longest%20Mountain%20in%20Array) - *Medium*
 - [Contiguous Array](./LeetCode/Medium/Contiguous%20Array) - *Medium*
 - [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) - *Easy*
